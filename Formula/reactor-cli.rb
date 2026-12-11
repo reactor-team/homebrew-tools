@@ -7,28 +7,28 @@
 class ReactorCli < Formula
   desc "Reactor partner CLI for uploading images and model weights"
   homepage "https://github.com/reactor-team/reactor-cli"
-  version "v1.20261211.23"
+  version "v1.20261211.24"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://releases.reactor.inc/reactor-cli/v1.20261211.23/reactor-cli_v1.20261211.23_darwin-arm64.tar.gz"
-      sha256 "f59a4a3c03eadfbb906fbeb8e68c559815e636303b29b08b81fc96bf8f98023a"
+      url "https://releases.reactor.inc/reactor-cli/v1.20261211.24/reactor-cli_v1.20261211.24_darwin-arm64.tar.gz"
+      sha256 "801e6b038b7d13970d6b4a4e62767930bbdaedc681bfa6a027c850aa61f2e267"
     end
     on_intel do
-      url "https://releases.reactor.inc/reactor-cli/v1.20261211.23/reactor-cli_v1.20261211.23_darwin-amd64.tar.gz"
-      sha256 "4da5a0e1a80cf62dd3a801d8b47c9934517ff193a64e334b00ee897b2ef462c1"
+      url "https://releases.reactor.inc/reactor-cli/v1.20261211.24/reactor-cli_v1.20261211.24_darwin-amd64.tar.gz"
+      sha256 "0da3ad2f5a1a0a8fdaef9e7d02ceeaa54d04b0efce37073d5cef3225f66d8d13"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.reactor.inc/reactor-cli/v1.20261211.23/reactor-cli_v1.20261211.23_linux-arm64.tar.gz"
-      sha256 "e55924669c64b4f3698e1975dee645474e99e0d18d98013450e5c16a70ee8374"
+      url "https://releases.reactor.inc/reactor-cli/v1.20261211.24/reactor-cli_v1.20261211.24_linux-arm64.tar.gz"
+      sha256 "867d0fd0fddcb3bdf5c6a3cc871aee7666509fbeab95357ab61516db3aea987e"
     end
     on_intel do
-      url "https://releases.reactor.inc/reactor-cli/v1.20261211.23/reactor-cli_v1.20261211.23_linux-amd64.tar.gz"
-      sha256 "407c8470c5c1ca9f6cbf1ed17be268e9c661150aefc5447409437961033ad4f2"
+      url "https://releases.reactor.inc/reactor-cli/v1.20261211.24/reactor-cli_v1.20261211.24_linux-amd64.tar.gz"
+      sha256 "c8dce935aa11a86a7a90e17758ed421b0516dbda4bffa976e1718d27d730bc5e"
     end
   end
 
